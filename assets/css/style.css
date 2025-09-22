@@ -1,0 +1,24 @@
+.navbar{
+    background-color: #34589e;
+}
+.nav-link:hover{
+    text-decoration: underline;
+}
+.navbar-brand{
+    font-size:xx-large !important;
+}
+#about{
+    background-color: #f2f2f2;
+}
+#contact{
+    background-color: #f3f4f6 !important;
+}
+.card{
+    background-color: #34589e !important;
+}
+.btn{
+    background-color: #34589e !important;
+}
+footer{
+    background-color: #34589e;
+}
